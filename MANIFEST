@@ -8,5 +8,8 @@ lib/Date/Chinese.pm
 
 t/01load.t
 t/02yearofthe.t
+t/03reference.t
+t/04errors.t
+t/05hygiene.t
 
 META.yml                                 Module meta-data (added by MakeMaker)
