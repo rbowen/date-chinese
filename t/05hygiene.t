@@ -18,8 +18,7 @@ my %manifest = map { /^(\S+)/ ? ( $1 => 1 ) : () } split /\n/, slurp('MANIFEST')
 my $pm = slurp('lib/Date/Chinese.pm');
 my $mf = slurp('Makefile.PL');
 
-TODO: {
-    local $TODO = 'modernizing is not done yet';
+{
 
     for my $file ( sort glob 't/*.t' ) {
         my $t = slurp($file);
