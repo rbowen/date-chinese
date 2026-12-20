@@ -9,3 +9,6 @@ t/02yearofthe.t
 t/03reference.t
 t/04errors.t
 t/05hygiene.t
+t/06ganzhi.t
+t/07day.t
+t/08hour.t

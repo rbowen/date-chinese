@@ -6,7 +6,7 @@ use Carp qw(croak);
 use Exporter qw(import);
 our @EXPORT = qw( yearofthe );
 
-our $VERSION = '1.16';
+our $VERSION = '1.17';
 
 sub yearofthe {
     croak 'yearofthe() takes one year' unless @_ == 1;

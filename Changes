@@ -1,5 +1,10 @@
 Revision history for Date::Chinese
 
+1.17  2026-12-20
+    - Sprint 1 tests first, in TODO blocks: t/06ganzhi.t (#1, the year's
+      stem and branch), t/07day.t (#2, the sixty-day count) and
+      t/08hour.t (#3, the double-hours).
+
 1.16  2026-12-20
     - The hygiene test checks for META.yml only in a git checkout, so the
       tests pass from the CPAN tarball too.
