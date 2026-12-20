@@ -7,8 +7,7 @@ use Date::Chinese;
 # Bad input croaks with a clear message that names the caller's line,
 # instead of a warning and a made-up year.
 
-TODO: {
-    local $TODO = 'input checks are not written yet';
+{
 
     for my $bad ( undef, '', 'x', '19x9', '2024.5', 2024.5, '1e3', ' 2024', [], {} ) {
         my $show = !defined $bad ? 'undef' : ref $bad ? 'a reference' : "'$bad'";

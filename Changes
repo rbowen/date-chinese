@@ -1,5 +1,10 @@
 Revision history for Date::Chinese
 
+1.15  2026-12-20
+    - yearofthe() croaks on a missing, extra, empty, undefined, fractional
+      or non-numeric year, naming the caller's line, instead of warning
+      or naming a year anyway. Test coverage is 100%.
+
 1.14  2026-12-20
     - Modernized: strict and warnings, our $VERSION, Exporter's import,
       no CVS keywords. Apache License 2.0. Makefile.PL gives the minimum

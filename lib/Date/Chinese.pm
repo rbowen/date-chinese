@@ -6,10 +6,13 @@ use Carp qw(croak);
 use Exporter qw(import);
 our @EXPORT = qw( yearofthe );
 
-our $VERSION = '1.14';
+our $VERSION = '1.15';
 
 sub yearofthe {
+    croak 'yearofthe() takes one year' unless @_ == 1;
     my $year = shift;
+    croak 'Year must be an integer, not ' . _show($year)
+        unless defined $year && !ref $year && $year =~ /\A[-+]?\d+\z/;
 
     my $cycle = ( $year - 3 ) % 60;
 
@@ -27,6 +30,13 @@ sub yearofthe {
     my $yearofthe = $branches[ $branch - 1 ];
 
     return "Year of the $yearofthe, $stem";
+}
+
+sub _show {
+    my $value = shift;
+    return 'undef'       unless defined $value;
+    return 'a reference' if ref $value;
+    return "'$value'";
 }
 
 1;
