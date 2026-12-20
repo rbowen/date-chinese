@@ -53,7 +53,7 @@ my $mf = slurp('Makefile.PL');
     like( $mf, qr/TEST_REQUIRES/, 'Test::More is a test requirement, not a runtime one' );
     like( $mf, qr{github\.com/rbowen/date-chinese\.git},  'Makefile.PL names the repository' );
     like( $mf, qr{github\.com/rbowen/date-chinese/issues}, 'Makefile.PL names the issue tracker' );
-    ok( !-e 'META.yml', 'no stale META.yml in the repository' );
+    ok( !-e 'META.yml', 'no stale META.yml in the repository' ) if -d '.git';
 
     # POD
     for my $section ( 'NAME', 'SYNOPSIS', 'DESCRIPTION', 'FUNCTIONS', 'ERRORS', 'ABOUT THE CHINESE CALENDAR',

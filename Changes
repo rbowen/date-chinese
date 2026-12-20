@@ -1,5 +1,9 @@
 Revision history for Date::Chinese
 
+1.16  2026-12-20
+    - The hygiene test checks for META.yml only in a git checkout, so the
+      tests pass from the CPAN tarball too.
+
 1.15  2026-12-20
     - yearofthe() croaks on a missing, extra, empty, undefined, fractional
       or non-numeric year, naming the caller's line, instead of warning
